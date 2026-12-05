@@ -46,7 +46,7 @@ Run files in sequential order. Make sure you have the raw mushrooms.csv dataset 
 
 -https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html for Logistic Regression
 
-- CS4347 Class Jupyter Notebook Assignments
+-CS4347 Class Jupyter Notebook Assignments
   
 -Claude AI used for assitance in one-hot encoding,formatting plots, general bugfixing and organization. AI sections labeled in code
 
