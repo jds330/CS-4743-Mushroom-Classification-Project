@@ -4,14 +4,14 @@ Author: Jason Strouphauer
 
 This projects implements and compares three machine learning models: Naive Bayes, Logistic Regression, and MLP Neural Network. 
 
-#Dataset
+# Dataset
 From the UCI Machine Learning Repository. 8,124 samples with 22 categorial attributes. Labels are (e) for edible and (p) for poisonous. https://archive.ics.uci.edu/dataset/73/mushroom
 
-#Files
+# Files
 clean.py: Loads, cleans, and summarizes raw and cleaned datasets. Saves mushrooms_clean.csv
 main.py: Encodes, splits, tunes, trains, and evaluates each model. Plots learning curves and confusion matrix.
 
-#Setup
+# Setup
 Dependencies:
 pip install pandas 
 pip install numpy 
