@@ -1,0 +1,10 @@
+# Mushroom Classification Requirments
+# Python 3.12.3 (TensorFlow 2.16 does not support Python 3.13+)
+# Install with: pip install -r requirements.txt
+tensorflow==2.16.2
+keras==3.15.1
+scikit-learn==1.9.1
+numpy==1.26.4
+pandas==3.0.6
+matplotlib==3.11.2
+ipython
